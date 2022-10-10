@@ -19,7 +19,7 @@ Anleitung für GitHub Desktop:
 5. Nun gebe den Branch einen nachvollziehbaren und wiedererkennbaren Namen und Klicke anschließend auf "Create Branch".
 ![Bildschirmfoto 2022-10-10 um 18 48 35](https://user-images.githubusercontent.com/32072214/194919930-64d1de10-6307-4820-8fb9-e73a5a0089d2.png)
 
-6. WICHTIG! Klicke hier auf "Bring my changes to NAME DES NEUEN BRANCH" da sonst die Änderungen gelöscht werden. Anschließend klicke auf Switch Branch. Nun kannst du anfangen Änderungen hinzuzufügen.
+6. ⚠️ **WICHTIG! Klicke hier auf "Bring my changes to NAME DES NEUEN BRANCH" da sonst die Änderungen gelöscht werden.** Anschließend klicke auf Switch Branch. Nun kannst du anfangen Änderungen hinzuzufügen.
 ![Bildschirmfoto 2022-10-10 um 18 50 08](https://user-images.githubusercontent.com/32072214/194920031-53672673-aac8-4172-80e1-4282e48d3d32.png)
 
 7. Prüfe ob oben als Current Branch nun der erstelle Branch ausgewählt ist. Füge anschließend unten rechts ein Kommentar mit den Änderungen hinzu und klicke auf "Commit to NAME DES NEUEN BRANCH".
