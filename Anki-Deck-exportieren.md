@@ -1,4 +1,4 @@
-Ziel ist es, gemeinsam ein Anki Deck Richtigen Format zu exportieren ohne dabei das dabei die eigenen Userdaten oder andere Decks beinhaltet sind.
+Ziel ist es, gemeinsam ein Anki Deck im richtigen Format zu exportieren ohne dabei das dabei die eigenen Userdaten oder andere Decks beinhaltet sind.
 
 1. Wir klicken auf den Reiter "Datei" und anschließend auf "Exportieren...".
 ![Bildschirmfoto 2022-10-10 um 19 26 32](https://user-images.githubusercontent.com/32072214/194922766-023daa8e-f2fd-4d6a-9f5f-878ebd93b395.png)
